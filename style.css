@@ -11,6 +11,7 @@
   --winter: #4a9fd8;    /* Winter term headings on the notes page (sky blue) */
   --muted: #6b6b6b;
   --link: #1a4f8a;
+  --visited: #6a3d8f;   /* links already visited, in the page content */
   --rule: #e4e4e4;
   --panel: #f5f5f5;
   --width: 42rem;
@@ -110,6 +111,10 @@ a {
   text-underline-offset: 2px;
 }
 
+/* Links already visited turn purple, in the page content only: the menu,
+   the site name and the footer keep their colours. */
+main a:visited { color: var(--visited); }
+
 .lede { font-size: 1.1rem; }
 
 .muted { color: var(--muted); }
@@ -118,7 +123,7 @@ a {
 
 /* The licence line at the foot of the notes page, set apart from the last table. */
 .license { margin-top: 2rem; }
-.license a { color: inherit; }
+.license a, .license a:visited { color: inherit; }
 
 /* A lone superscript or subscript should not push its line apart. */
 sup, sub { line-height: 0; }
