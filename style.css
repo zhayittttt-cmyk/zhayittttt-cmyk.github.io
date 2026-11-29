@@ -17,11 +17,11 @@
   --serif: "Source Serif 4", Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
 }
 
-/* ⊗ ℙ ℤ ∫, which Source Serif 4 lacks, for the course symbols on the notes page.
-   A four-glyph cut of Noto Sans Math (SIL Open Font License, fonts/OFL.txt). */
+/* ⊗ ℙ ℤ ∫ ⇄ ℵ, which Source Serif 4 lacks, for the symbols on the notes page.
+   A six-glyph cut of Noto Sans Math (SIL Open Font License, fonts/OFL.txt). */
 @font-face {
   font-family: "Math Symbols";
-  src: url("fonts/math-symbols.woff2") format("woff2");
+  src: url("fonts/math-symbols.woff2?v=2") format("woff2");
   font-display: swap;
 }
 
@@ -208,6 +208,7 @@ th {
 
 .sym.multi { font-size: .9em; }
 .sym sup { font-size: .6em; vertical-align: .55em; }
+.sym sub { font-size: .6em; vertical-align: -.25em; }
 .sym .scripts sup, .sym .scripts sub { font-size: .55em; }
 
 .term:has(> h3.fall) { --season: var(--fall); }
