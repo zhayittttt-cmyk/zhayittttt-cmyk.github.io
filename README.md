@@ -1,6 +1,6 @@
 # Personal site
 
-Plain HTML, one stylesheet, no build step. Hosted on GitHub Pages.
+Plain HTML, one stylesheet, one small script, no build step. Hosted on GitHub Pages.
 
 ## Layout
 
@@ -13,6 +13,7 @@ reading.html      self-study list
 now.html          what you're doing this term
 404.html          served for any missing URL (uses absolute paths for that reason)
 style.css         all styling; colours and widths are variables at the top
+links.js          turns a clicked link in the page content purple until the page is refreshed
 cv/cv.pdf         your CV                                  (add the file)
 notes/<course>-<term>/notes.pdf   one folder per course   (add the files)
 notes/short/<topic>.pdf           short notes, one PDF per topic
@@ -46,7 +47,7 @@ fonts/            math-symbols.woff2: the symbols ⊗ ℙ ℤ ∫ ⇄ ℵ for th
 
 - Folder and file names: lowercase, no spaces, no `&` (they become `%20` and `%26` in URLs). Course folders are `<code>-<term>`: `math570-f26`, `comp252-w26`.
 - `publish.sh` sets the "Updated" cell of a row on the notes page to the current month whenever one of the row's PDFs changes. For a PDF added another way, change the cell by hand. Keep each table row of `notes.html` on one line: the script finds a row by its PDF link.
-- Every page links the stylesheet and the icons with a version number (the `?v=` at the end of the link). After changing `style.css` or an icon, raise that number on every page; otherwise browsers keep showing the copy they saved.
+- Every page links the stylesheet, the script and the icons with a version number (the `?v=` at the end of the link). After changing `style.css`, `links.js` or an icon, raise its number on every page; otherwise browsers keep showing the copy they saved.
 - On the notes page, term headings are `<h3>`, coloured by season: `<h3 class="fall">` or `<h3 class="winter">`. The two colours are `--fall` and `--winter` at the top of `style.css`.
 - Course symbols (notes page): each course name has a symbol before it, in its term's colour; the markup is in the editing notes at the top of `notes.html`. Short-note topics have symbols too, in grey. A symbol that Source Serif 4 lacks (beyond ⊗ ℙ ℤ ∫ ⇄ ℵ) falls back to whatever font the visitor has.
 - Time capsule (notes page): one line per result announced during a term, newest first, each linked to a write-up. The markup is an `<aside class="capsule fall">` (or `winter`) inside the term's `<section class="term">`; copy the Fall 2026 one.
