@@ -193,7 +193,7 @@ th {
   padding-left: .8rem;
   border-left: 2px solid var(--rule);
   color: var(--muted);
-  font-size: .82rem;
+  font-size: .75rem;
   line-height: 1.4;
 }
 
@@ -208,14 +208,14 @@ th {
 
 .capsule li {
   display: grid;
-  grid-template-columns: 2.7rem 1fr;
+  grid-template-columns: 3.3em 1fr;
   margin: 0 0 .4rem;
 }
 
 .capsule li:last-child { margin-bottom: 0; }
 
 .capsule .when {
-  font-size: .7rem;
+  font-size: .64rem;
   letter-spacing: .04em;
   text-transform: uppercase;
   line-height: 1.64;   /* lines up with the first line of the text beside it */
