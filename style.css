@@ -17,6 +17,14 @@
   --serif: "Source Serif 4", Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
 }
 
+/* ⊗ ℙ ℤ ∫, which Source Serif 4 lacks, for the course symbols on the notes page.
+   A four-glyph cut of Noto Sans Math (SIL Open Font License, fonts/OFL.txt). */
+@font-face {
+  font-family: "Math Symbols";
+  src: url("fonts/math-symbols.woff2") format("woff2");
+  font-display: swap;
+}
+
 * { box-sizing: border-box; }
 
 html { font-size: 17px; }
@@ -178,6 +186,32 @@ th {
 }
 
 .nowrap { white-space: nowrap; }
+
+/* Course symbols (notes page): a symbol before each course name, in the
+   colour of its term. Markup in the editing notes at the top of notes.html. */
+.course {
+  display: flex;
+  align-items: baseline;
+  gap: .5rem;
+}
+
+.sym {
+  flex: none;
+  width: 1.7rem;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--season, var(--muted));
+  font-family: "Source Serif 4", "Math Symbols", Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  font-size: 1.2em;
+  line-height: 1;
+}
+
+.sym.multi { font-size: .9em; }
+.sym sup { font-size: .6em; vertical-align: .55em; }
+.sym .scripts sup, .sym .scripts sub { font-size: .55em; }
+
+.term:has(> h3.fall) { --season: var(--fall); }
+.term:has(> h3.winter) { --season: var(--winter); }
 
 /* Time capsule (notes page) ---------------------------------- */
 

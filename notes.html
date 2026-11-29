@@ -12,7 +12,7 @@
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="favicon-192.png?v=2" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -41,6 +41,9 @@
     One table per term, newest first. One folder per course under notes/,
     named <course>-<term>/ with no spaces, e.g. notes/math570-f26/part1.pdf.
     Term headings take class="fall" or class="winter" for their colour.
+    Each course name has a symbol before it, in the colour of its term:
+    <td><span class="course"><span class="sym" aria-hidden="true">μ</span><a ...>MATH 564 — ...</a></span></td>
+    Add class "multi" to a symbol of two or more characters (NP, det), which sets it smaller.
     Time capsule (optional): wrap the term in <section class="term"> and put an
     <aside class="capsule fall"> (or winter) after its table, as in Fall 2026.
     It shows beside the term on wide screens, to the right of the table on phones
@@ -57,11 +60,11 @@
       <tr><th>Course</th><th>Instructor</th><th>Notes</th><th>Status</th><th class="nowrap">Updated</th></tr>
     </thead>
     <tbody>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/math-570/" target="_blank" rel="noopener">MATH 570 — Higher Algebra 1</a></td><td>M. Pichot</td><td class="nowrap"><a href="notes/math570-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math570-f26/part2.pdf" target="_blank" rel="noopener">Part2</a><br><a href="notes/math570-f26/part3.pdf" target="_blank" rel="noopener">Part3</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/math-564/" target="_blank" rel="noopener">MATH 564 — Real Analysis and Measure Theory</a></td><td>J. A. Toth</td><td class="nowrap"><a href="notes/math564-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math564-f26/part2.pdf" target="_blank" rel="noopener">Part2</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><a href="https://www.math.mcgill.ca/atserunyan/Courses/2026F.Math592.DST/" target="_blank" rel="noopener">MATH 592 — Descriptive Set Theory</a></td><td>A. Tserunyan</td><td class="nowrap"><a href="notes/math592-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math592-f26/part2.pdf" target="_blank" rel="noopener">Part2</a><br><a href="notes/math592-f26/part3.pdf" target="_blank" rel="noopener">Part3</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/math-356/" target="_blank" rel="noopener">MATH 356 — Honours Probability</a></td><td>L. Addario-Berry</td><td class="nowrap"><a href="notes/math356-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math356-f26/part2.pdf" target="_blank" rel="noopener">Part2</a><br><a href="notes/math356-f26/part3.pdf" target="_blank" rel="noopener">Part3</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/comp-362/" target="_blank" rel="noopener">COMP 362 — Honours Algorithm Design</a></td><td>A. Vetta</td><td class="nowrap"><a href="notes/comp362-f26/notes.pdf" target="_blank" rel="noopener">PDF</a><br><a href="notes/comp362-f26/concise.pdf" target="_blank" rel="noopener">PDF(Concise)</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">⊗</span><a href="https://coursecatalogue.mcgill.ca/courses/math-570/" target="_blank" rel="noopener">MATH 570 — Higher Algebra&nbsp;1</a></span></td><td>M. Pichot</td><td class="nowrap"><a href="notes/math570-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math570-f26/part2.pdf" target="_blank" rel="noopener">Part2</a><br><a href="notes/math570-f26/part3.pdf" target="_blank" rel="noopener">Part3</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">μ</span><a href="https://coursecatalogue.mcgill.ca/courses/math-564/" target="_blank" rel="noopener">MATH 564 — Real Analysis and Measure Theory</a></span></td><td>J. A. Toth</td><td class="nowrap"><a href="notes/math564-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math564-f26/part2.pdf" target="_blank" rel="noopener">Part2</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true"><b>Σ</b><span class="scripts"><sup>1</sup><sub>1</sub></span></span><a href="https://www.math.mcgill.ca/atserunyan/Courses/2026F.Math592.DST/" target="_blank" rel="noopener">MATH 592 — Descriptive Set Theory</a></span></td><td>A. Tserunyan</td><td class="nowrap"><a href="notes/math592-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math592-f26/part2.pdf" target="_blank" rel="noopener">Part2</a><br><a href="notes/math592-f26/part3.pdf" target="_blank" rel="noopener">Part3</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">ℙ</span><a href="https://coursecatalogue.mcgill.ca/courses/math-356/" target="_blank" rel="noopener">MATH 356 — Honours Probability</a></span></td><td>L. Addario-Berry</td><td class="nowrap"><a href="notes/math356-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math356-f26/part2.pdf" target="_blank" rel="noopener">Part2</a><br><a href="notes/math356-f26/part3.pdf" target="_blank" rel="noopener">Part3</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
+      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">NP</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-362/" target="_blank" rel="noopener">COMP 362 — Honours Algorithm Design</a></span></td><td>A. Vetta</td><td class="nowrap"><a href="notes/comp362-f26/notes.pdf" target="_blank" rel="noopener">PDF</a><br><a href="notes/comp362-f26/concise.pdf" target="_blank" rel="noopener">PDF(Concise)</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
     </tbody>
   </table>
   </div>
@@ -88,12 +91,12 @@
       <tr><th>Course</th><th>Instructor</th><th>Notes</th><th>Status</th><th class="nowrap">Updated</th></tr>
     </thead>
     <tbody>
-      <tr><td><a href="https://www.math.mcgill.ca/atserunyan/Courses/2026_W.Math565.Functional/" target="_blank" rel="noopener">MATH 565 — Functional Analysis (audited)</a></td><td>A. Tserunyan</td><td class="muted nowrap">no notes</td><td>—</td><td class="nowrap">—</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/math-251/" target="_blank" rel="noopener">MATH 251 — Honours Algebra 2</a></td><td>P. Allen</td><td><a href="notes/math251-w26/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/math-255/" target="_blank" rel="noopener">MATH 255 — Honours Analysis 2</a></td><td>J. Vétois</td><td><a href="notes/math255-w26/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><a href="https://luc.devroye.org/252.html" target="_blank" rel="noopener">COMP 252 — Honours Algorithms and Data Structures</a></td><td>L. Devroye</td><td><a href="notes/comp252-w26/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Oct 2026</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/comp-302/" target="_blank" rel="noopener">COMP 302 — Programming Languages and Paradigms</a></td><td>J. Errington</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/comp-303/" target="_blank" rel="noopener">COMP 303 — Software Design</a></td><td>J. Guo</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">ℓ<sup>2</sup></span><a href="https://www.math.mcgill.ca/atserunyan/Courses/2026_W.Math565.Functional/" target="_blank" rel="noopener">MATH 565 — Functional Analysis (audited)</a></span></td><td>A. Tserunyan</td><td class="muted nowrap">no notes</td><td>—</td><td class="nowrap">—</td></tr>
+      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">det</span><a href="https://coursecatalogue.mcgill.ca/courses/math-251/" target="_blank" rel="noopener">MATH 251 — Honours Algebra&nbsp;2</a></span></td><td>P. Allen</td><td><a href="notes/math251-w26/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">∫</span><a href="https://coursecatalogue.mcgill.ca/courses/math-255/" target="_blank" rel="noopener">MATH 255 — Honours Analysis&nbsp;2</a></span></td><td>J. Vétois</td><td><a href="notes/math255-w26/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">Θ</span><a href="https://luc.devroye.org/252.html" target="_blank" rel="noopener">COMP 252 — Honours Algorithms and Data Structures</a></span></td><td>L. Devroye</td><td><a href="notes/comp252-w26/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Oct 2026</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">λ</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-302/" target="_blank" rel="noopener">COMP 302 — Programming Languages and Paradigms</a></span></td><td>J. Errington</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
+      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">{ }</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-303/" target="_blank" rel="noopener">COMP 303 — Software Design</a></span></td><td>J. Guo</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
     </tbody>
   </table>
   </div>
@@ -113,11 +116,11 @@
       <tr><th>Course</th><th>Instructor</th><th>Notes</th><th>Status</th><th class="nowrap">Updated</th></tr>
     </thead>
     <tbody>
-      <tr><td><a href="https://www.math.mcgill.ca/darmon/courses/25-26/algebra/algebra.html" target="_blank" rel="noopener">MATH 245 — Honours Algebra 1</a></td><td>H. Darmon</td><td><a href="notes/math245-f25/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/math-254/" target="_blank" rel="noopener">MATH 254 — Honours Analysis 1</a></td><td>P. Guan</td><td><a href="notes/math254-f25/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/comp-250/" target="_blank" rel="noopener">COMP 250 — Introduction to Computer Science</a></td><td>G. Alberini</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/comp-206/" target="_blank" rel="noopener">COMP 206 — Introduction to Software Systems</a></td><td>M. Elsaadawy, J. Errington</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
-      <tr><td><a href="https://coursecatalogue.mcgill.ca/courses/comp-273/" target="_blank" rel="noopener">COMP 273 — Introduction to Computer Systems</a></td><td>M. Bérubé-Vallière</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">ℤ</span><a href="https://www.math.mcgill.ca/darmon/courses/25-26/algebra/algebra.html" target="_blank" rel="noopener">MATH 245 — Honours Algebra&nbsp;1</a></span></td><td>H. Darmon</td><td><a href="notes/math245-f25/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">ε</span><a href="https://coursecatalogue.mcgill.ca/courses/math-254/" target="_blank" rel="noopener">MATH 254 — Honours Analysis&nbsp;1</a></span></td><td>P. Guan</td><td><a href="notes/math254-f25/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true"><i>O</i></span><a href="https://coursecatalogue.mcgill.ca/courses/comp-250/" target="_blank" rel="noopener">COMP 250 — Introduction to Computer Science</a></span></td><td>G. Alberini</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
+      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">&gt;_</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-206/" target="_blank" rel="noopener">COMP 206 — Introduction to Software Systems</a></span></td><td>M. Elsaadawy, J. Errington</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
+      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">01</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-273/" target="_blank" rel="noopener">COMP 273 — Introduction to Computer Systems</a></span></td><td>M. Bérubé-Vallière</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
     </tbody>
   </table>
   </div>
