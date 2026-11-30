@@ -13,7 +13,7 @@ reading.html      self-study list
 now.html          what you're doing this term
 404.html          served for any missing URL (uses absolute paths for that reason)
 style.css         all styling; colours and widths are variables at the top
-links.js          turns a clicked link in the page content purple until the page is refreshed
+links.js          changes the colour of a clicked link in the page content until the page is refreshed
 cv/cv.pdf         your CV                                  (add the file)
 notes/<course>-<term>/notes.pdf   one folder per course   (add the files)
 notes/short/<topic>.pdf           short notes, one PDF per topic

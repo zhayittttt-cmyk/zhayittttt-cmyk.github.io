@@ -1,5 +1,6 @@
-// Links in the page content turn purple once clicked (the class "clicked",
-// coloured in style.css). Nothing is stored, so a refresh turns them blue again.
+// Links in the page content change colour once clicked (the class "clicked",
+// coloured by --clicked in style.css). Nothing is stored, so a refresh turns
+// them blue again.
 (function () {
   function mark(event) {
     var link = event.target.closest && event.target.closest("main a[href]");
