@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>McGill math course notes (MATH 592, 570, 564, 356, 251, 255, 245, 254, COMP 362, 252) — Yitian Zhang</title>
-  <meta name="description" content="Free LaTeX lecture notes from McGill University courses: MATH 592 Descriptive Set Theory, MATH 570 Higher Algebra 1, MATH 564 Real Analysis and Measure Theory, MATH 356 Honours Probability, MATH 251 Honours Algebra 2, MATH 255 Honours Analysis 2, MATH 245 Honours Algebra 1, MATH 254 Honours Analysis 1, COMP 362 Honours Algorithm Design, COMP 252 Honours Algorithms and Data Structures. Short notes on the Cantor–Schröder–Bernstein theorem, cardinality, the Axiom of Choice and Zorn's lemma.">
+  <title>Short math notes: basic set theory (PDF) — Yitian Zhang</title>
+  <meta name="description" content="Short LaTeX notes on facts used all over mathematics, as PDFs: the Cantor–Schröder–Bernstein theorem, cardinality, the axiom of choice and Zorn's lemma, and the arithmetic of infinite sets.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
@@ -33,132 +33,17 @@
 </header>
 
 <main>
-  <h2>Course Notes</h2>
-  <p>Notes I took during lectures at McGill. If you find mistakes, email me or <a href="https://github.com/zhayittttt-cmyk/zhayittttt-cmyk.github.io/issues" target="_blank" rel="noopener">open an issue</a>.</p>
-
-
-
-  <!--
-    One table per term, newest first. One folder per course under notes/,
-    named <course>-<term>/ with no spaces, e.g. notes/math570-f26/part1.pdf.
-    Term headings take class="fall" or class="winter" for their colour.
-    Each course name has a symbol before it, in the colour of its term:
-    <td><span class="course"><span class="sym" aria-hidden="true">μ</span><a ...>MATH 564 — ...</a></span></td>
-    Add class "multi" to a symbol of two or more characters (NP, det), which sets it smaller.
-    Each term is a <section class="term">; copy one to add a term.
-    Time capsule (optional): put an <aside class="capsule fall"> (or winter)
-    after the term's table, as in Fall 2026.
-    It shows beside the term on wide screens, to the right of the table on phones
-    (the term scrolls sideways), and under the table at widths in between.
-    Keep each table row on one line: publish.sh finds a row by its PDF link and
-    sets the row's "Updated" cell to the current month when that PDF changes.
-  -->
-
-  <section class="term">
-  <h3 class="winter">Winter 2027</h3>
-  <div class="table-wrap">
-  <table>
-    <thead>
-      <tr><th>Course</th><th>Instructor</th><th>Notes</th><th>Status</th><th class="nowrap">Updated</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">ℓ<sup>2</sup></span><a href="https://coursecatalogue.mcgill.ca/courses/math-565/" target="_blank" rel="noopener">MATH 565 — Functional Analysis</a></span></td><td>A. Tserunyan</td><td class="muted nowrap">—</td><td>upcoming</td><td class="nowrap">—</td></tr>
-      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">Gal</span><a href="https://coursecatalogue.mcgill.ca/courses/math-457/" target="_blank" rel="noopener">MATH 457 — Honours Algebra&nbsp;4</a></span></td><td>J. Kamnitzer</td><td class="muted nowrap">—</td><td>upcoming</td><td class="nowrap">—</td></tr>
-      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">Ext</span><a href="https://coursecatalogue.mcgill.ca/courses/math-571/" target="_blank" rel="noopener">MATH 571 — Higher Algebra&nbsp;2</a></span></td><td>M. Pichot</td><td class="muted nowrap">—</td><td>upcoming</td><td class="nowrap">—</td></tr>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">∇</span><a href="https://coursecatalogue.mcgill.ca/courses/math-358/" target="_blank" rel="noopener">MATH 358 — Honours Advanced Calculus</a></span></td><td>J. A. Toth</td><td class="muted nowrap">—</td><td>upcoming</td><td class="nowrap">—</td></tr>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">Σ*</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-330/" target="_blank" rel="noopener">COMP 330 — Theory of Computation</a></span></td><td>M. Bérubé-Vallières</td><td class="muted nowrap">—</td><td>upcoming</td><td class="nowrap">—</td></tr>
-    </tbody>
-  </table>
-  </div>
-  </section>
-
-  <section class="term">
-  <h3 class="fall">Fall 2026</h3>
-  <div class="table-wrap">
-  <table>
-    <thead>
-      <tr><th>Course</th><th>Instructor</th><th>Notes</th><th>Status</th><th class="nowrap">Updated</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">⊗</span><a href="https://coursecatalogue.mcgill.ca/courses/math-570/" target="_blank" rel="noopener">MATH 570 — Higher Algebra&nbsp;1</a></span></td><td>M. Pichot</td><td class="nowrap"><a href="notes/math570-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math570-f26/part2.pdf" target="_blank" rel="noopener">Part2</a><br><a href="notes/math570-f26/part3.pdf" target="_blank" rel="noopener">Part3</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">μ</span><a href="https://coursecatalogue.mcgill.ca/courses/math-564/" target="_blank" rel="noopener">MATH 564 — Real Analysis and Measure Theory</a></span></td><td>J. A. Toth</td><td class="nowrap"><a href="notes/math564-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math564-f26/part2.pdf" target="_blank" rel="noopener">Part2</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true"><b>Σ</b><span class="scripts"><sup>1</sup><sub>1</sub></span></span><a href="https://www.math.mcgill.ca/atserunyan/Courses/2026F.Math592.DST/" target="_blank" rel="noopener">MATH 592 — Descriptive Set Theory</a></span></td><td>A. Tserunyan</td><td class="nowrap"><a href="notes/math592-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math592-f26/part2.pdf" target="_blank" rel="noopener">Part2</a><br><a href="notes/math592-f26/part3.pdf" target="_blank" rel="noopener">Part3</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">ℙ</span><a href="https://coursecatalogue.mcgill.ca/courses/math-356/" target="_blank" rel="noopener">MATH 356 — Honours Probability</a></span></td><td>L. Addario-Berry</td><td class="nowrap"><a href="notes/math356-f26/part1.pdf" target="_blank" rel="noopener">Part1</a><br><a href="notes/math356-f26/part2.pdf" target="_blank" rel="noopener">Part2</a><br><a href="notes/math356-f26/part3.pdf" target="_blank" rel="noopener">Part3</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">NP</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-362/" target="_blank" rel="noopener">COMP 362 — Honours Algorithm Design</a></span></td><td>A. Vetta</td><td class="nowrap"><a href="notes/comp362-f26/notes.pdf" target="_blank" rel="noopener">PDF</a><br><a href="notes/comp362-f26/concise.pdf" target="_blank" rel="noopener">PDF(Concise)</a></td><td>in progress</td><td class="nowrap">Nov 2026</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <aside class="capsule fall" aria-label="Announced in mathematics during Fall 2026">
-    <ul>
-      <li><span class="when">Nov</span><span><a href="https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026" target="_blank" rel="noopener">Matrix multiplication exponent</a> claimed to be exactly 9/4 by OpenAI</span></li>
-      <li><span class="when">Nov</span><span><a href="https://github.com/openai/math/tree/main/preprints/Strongly-polynomial-linear-programming-November-24-2026" target="_blank" rel="noopener">Strongly polynomial linear programming</a> (Smale’s ninth problem) claimed solved by OpenAI</span></li>
-      <li><span class="when">Nov</span><span><a href="https://blog.computationalcomplexity.org/2026/11/vp-vnp.html" target="_blank" rel="noopener">VP ≠ VNP</a> claimed proven by Anthropic, and hours later by OpenAI</span></li>
-      <li><span class="when">Nov</span><span><a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/" target="_blank" rel="noopener">Generalized Riemann hypothesis</a> claimed proven by Levent Alpöge and Claude</span></li>
-      <li><span class="when">Oct</span><span><a href="https://openai.com/index/building-scientific-understanding-with-academic-communities/" target="_blank" rel="noopener">Kakeya conjecture in all dimensions</a> claimed proven by OpenAI</span></li>
-      <li><span class="when">Oct</span><span><a href="https://www.thestar.com.my/tech/tech-news/2026/11/09/how-ai-just-blew-up-a-key-tenet-of-computer-science" target="_blank" rel="noopener">Exponential time hypothesis</a> claimed refuted by OpenAI</span></li>
-      <li><span class="when">Oct</span><span><a href="https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers" target="_blank" rel="noopener">722 AI-written papers</a> released at once by OpenAI, with weaker forms of several Millennium Prize problems claimed resolved</span></li>
-      <li><span class="when">Oct</span><span><a href="https://quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007" target="_blank" rel="noopener">Unique games conjecture</a> claimed proven by OpenAI</span></li>
-      <li><span class="when">Sept</span><span><a href="https://openai.com/index/navier-stokes-solution/" target="_blank" rel="noopener">Navier–Stokes problem</a> claimed solved by OpenAI</span></li>
-    </ul>
-  </aside>
-  </section>
-
-  <section class="term">
-  <h3 class="winter">Winter 2026</h3>
-  <div class="table-wrap">
-  <table>
-    <thead>
-      <tr><th>Course</th><th>Instructor</th><th>Notes</th><th>Status</th><th class="nowrap">Updated</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">ℓ<sup>2</sup></span><a href="https://www.math.mcgill.ca/atserunyan/Courses/2026_W.Math565.Functional/" target="_blank" rel="noopener">MATH 565 — Functional Analysis (audited)</a></span></td><td>A. Tserunyan</td><td class="muted nowrap">no notes</td><td>—</td><td class="nowrap">—</td></tr>
-      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">det</span><a href="https://coursecatalogue.mcgill.ca/courses/math-251/" target="_blank" rel="noopener">MATH 251 — Honours Algebra&nbsp;2</a></span></td><td>P. Allen</td><td><a href="notes/math251-w26/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">∫</span><a href="https://coursecatalogue.mcgill.ca/courses/math-255/" target="_blank" rel="noopener">MATH 255 — Honours Analysis&nbsp;2</a></span></td><td>J. Vétois</td><td><a href="notes/math255-w26/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">Θ</span><a href="https://luc.devroye.org/252.html" target="_blank" rel="noopener">COMP 252 — Honours Algorithms and Data Structures</a></span></td><td>L. Devroye</td><td><a href="notes/comp252-w26/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Oct 2026</td></tr>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">λ</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-302/" target="_blank" rel="noopener">COMP 302 — Programming Languages and Paradigms</a></span></td><td>J. Errington</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
-      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">{ }</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-303/" target="_blank" rel="noopener">COMP 303 — Software Design</a></span></td><td>J. Guo</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <aside class="capsule winter" aria-label="Announced in mathematics after Winter 2026">
-    <ul>
-      <li><span class="when">July</span><span><a href="https://www.simonsfoundation.org/2026/07/23/2026-fields-medals-awarded-to-four-of-worlds-top-mathematicians/" target="_blank" rel="noopener">Fields Medals</a> awarded to Hong Wang and Yu Deng</span></li>
-      <li><span class="when">July</span><span><a href="https://www.smithsonianmag.com/smart-news/ai-disproves-a-decades-old-mathematical-idea-the-biggest-conjecture-that-the-tech-has-played-a-role-in-yet-180989189/" target="_blank" rel="noopener">Jacobian conjecture</a> disproved by Levent Alpöge, Akhil Mathew and Claude</span></li>
-    </ul>
-  </aside>
-  </section>
-
-  <section class="term">
-  <h3 class="fall">Fall 2025</h3>
-  <div class="table-wrap">
-  <table>
-    <thead>
-      <tr><th>Course</th><th>Instructor</th><th>Notes</th><th>Status</th><th class="nowrap">Updated</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">ℤ</span><a href="https://www.math.mcgill.ca/darmon/courses/25-26/algebra/algebra.html" target="_blank" rel="noopener">MATH 245 — Honours Algebra&nbsp;1</a></span></td><td>H. Darmon</td><td><a href="notes/math245-f25/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true">ε</span><a href="https://coursecatalogue.mcgill.ca/courses/math-254/" target="_blank" rel="noopener">MATH 254 — Honours Analysis&nbsp;1</a></span></td><td>P. Guan</td><td><a href="notes/math254-f25/notes.pdf" target="_blank" rel="noopener">PDF</a></td><td>complete</td><td class="nowrap">Nov 2026</td></tr>
-      <tr><td><span class="course"><span class="sym" aria-hidden="true"><i>O</i></span><a href="https://coursecatalogue.mcgill.ca/courses/comp-250/" target="_blank" rel="noopener">COMP 250 — Introduction to Computer Science</a></span></td><td>G. Alberini</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
-      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">&gt;_</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-206/" target="_blank" rel="noopener">COMP 206 — Introduction to Software Systems</a></span></td><td>M. Elsaadawy, J. Errington</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
-      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">01</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-273/" target="_blank" rel="noopener">COMP 273 — Introduction to Computer Systems</a></span></td><td>M. Bérubé-Vallières</td><td class="muted nowrap">not shared</td><td>—</td><td class="nowrap">—</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <aside class="capsule fall before" aria-label="Announced in mathematics before Fall 2025">
-    <ul>
-      <li><span class="when">Feb 2025</span><span><a href="https://arxiv.org/abs/2502.17655" target="_blank" rel="noopener">Kakeya conjecture in three dimensions</a> proven by Hong Wang and Joshua Zahl</span></li>
-    </ul>
-  </aside>
-  </section>
-
   <h2>Short notes</h2>
-  <p>Short notes on facts that are used all over mathematics, one PDF per topic.</p>
+  <p>Short notes on facts that are used all over mathematics, one PDF per topic. If you find mistakes, email me or <a href="https://github.com/zhayittttt-cmyk/zhayittttt-cmyk.github.io/issues" target="_blank" rel="noopener">open an issue</a>.</p>
 
   <!--
     One PDF per topic in notes/short/, lowercase names with no spaces.
     One heading and one table per subject; add a row per note.
-    Each topic has a symbol before it, as the courses do (markup at the top of the page),
-    with the topic text wrapped in a <span>.
+    Each topic has a symbol before it, with the topic text wrapped in a <span>:
+    <td><span class="course"><span class="sym" aria-hidden="true">ℵ<sub>0</sub></span><span>topic</span></span></td>
+    Add class "multi" to a symbol of two or more characters (AC), which sets it smaller.
+    Keep each table row on one line: publish.sh finds a row by its PDF link and
+    sets the row's "Updated" cell to the current month when that PDF changes.
   -->
   <h3>Basic set theory</h3>
   <div class="table-wrap">
