@@ -12,7 +12,7 @@
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="favicon-192.png?v=2" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
-  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="style.css?v=14">
   <script src="links.js?v=2" defer></script>
 </head>
 <body>
@@ -45,13 +45,32 @@
     Each course name has a symbol before it, in the colour of its term:
     <td><span class="course"><span class="sym" aria-hidden="true">μ</span><a ...>MATH 564 — ...</a></span></td>
     Add class "multi" to a symbol of two or more characters (NP, det), which sets it smaller.
-    Time capsule (optional): wrap the term in <section class="term"> and put an
-    <aside class="capsule fall"> (or winter) after its table, as in Fall 2026.
+    Each term is a <section class="term">; copy one to add a term.
+    Time capsule (optional): put an <aside class="capsule fall"> (or winter)
+    after the term's table, as in Fall 2026.
     It shows beside the term on wide screens, to the right of the table on phones
     (the term scrolls sideways), and under the table at widths in between.
     Keep each table row on one line: publish.sh finds a row by its PDF link and
     sets the row's "Updated" cell to the current month when that PDF changes.
   -->
+
+  <section class="term">
+  <h3 class="winter">Winter 2027</h3>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Course</th><th>Instructor</th><th>Notes</th><th>Status</th><th class="nowrap">Updated</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">ℓ<sup>2</sup></span><a href="https://coursecatalogue.mcgill.ca/courses/math-565/" target="_blank" rel="noopener">MATH 565 — Functional Analysis</a></span></td><td>TBA</td><td class="muted nowrap">—</td><td>upcoming</td><td class="nowrap">—</td></tr>
+      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">Gal</span><a href="https://coursecatalogue.mcgill.ca/courses/math-457/" target="_blank" rel="noopener">MATH 457 — Honours Algebra&nbsp;4</a></span></td><td>TBA</td><td class="muted nowrap">—</td><td>upcoming</td><td class="nowrap">—</td></tr>
+      <tr><td><span class="course"><span class="sym multi" aria-hidden="true">Ext</span><a href="https://coursecatalogue.mcgill.ca/courses/math-571/" target="_blank" rel="noopener">MATH 571 — Higher Algebra&nbsp;2</a></span></td><td>TBA</td><td class="muted nowrap">—</td><td>upcoming</td><td class="nowrap">—</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">∇</span><a href="https://coursecatalogue.mcgill.ca/courses/math-358/" target="_blank" rel="noopener">MATH 358 — Honours Advanced Calculus</a></span></td><td>TBA</td><td class="muted nowrap">—</td><td>upcoming</td><td class="nowrap">—</td></tr>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">Σ*</span><a href="https://coursecatalogue.mcgill.ca/courses/comp-330/" target="_blank" rel="noopener">COMP 330 — Theory of Computation</a></span></td><td>TBA</td><td class="muted nowrap">—</td><td>upcoming</td><td class="nowrap">—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  </section>
 
   <section class="term">
   <h3 class="fall">Fall 2026</h3>
