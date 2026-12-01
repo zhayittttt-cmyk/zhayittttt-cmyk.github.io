@@ -338,15 +338,20 @@ th {
   }
 }
 
-/* Description lists (reading, projects) ---------------------- */
+/* Reading list: one bullet per book or course, its title in bold ---- */
 
-dl dt {
-  font-weight: 600;
-  margin-top: 1rem;
+.reading {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
 }
 
-dl dd {
-  margin: .15rem 0 0;
+.reading li { margin-top: 1rem; }
+.reading li::marker { color: var(--muted); }
+
+.reading .title {
+  display: block;
+  font-weight: 600;
+  margin-bottom: .15rem;
 }
 
 /* Callout box ------------------------------------------------ */

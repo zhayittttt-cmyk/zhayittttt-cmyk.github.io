@@ -12,7 +12,7 @@
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="favicon-192.png?v=2" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
-  <link rel="stylesheet" href="style.css?v=14">
+  <link rel="stylesheet" href="style.css?v=15">
   <script src="links.js?v=2" defer></script>
 </head>
 <body>
@@ -23,9 +23,9 @@
     <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="notes.html">Notes</a></li>
+      <li><a href="reading.html" aria-current="page">Reading</a></li>
       <li><a href="research.html">Research</a></li>
       <li><a href="tutoring.html">Tutoring</a></li>
-      <li><a href="reading.html" aria-current="page">Reading</a></li>
       <li><a href="now.html">Now</a></li>
       <li><a href="cv/cv.pdf" target="_blank" rel="noopener">CV</a></li>
     </ul>
@@ -35,26 +35,25 @@
 <main>
   <p>Mathematics I've worked through outside of coursework.</p>
 
-  <dl>
-    <dt>Real analysis — <a href="https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/" target="_blank" rel="noopener">MIT 18.100A, Real Analysis</a> (OpenCourseWare, Casey Rodriguez)</dt>
-    <dd>Worked through the full course independently before the honours analysis sequence; construction of the reals, sequences and series, metric-space topology, continuity, differentiation and the Riemann integral. <a href="notes/mit18100/notes.pdf" target="_blank" rel="noopener">My 18.100A lecture notes (PDF)</a>.</dd>
-
-    <dt>Functional analysis — <a href="https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/" target="_blank" rel="noopener">MIT 18.102, Introduction to Functional Analysis</a> (OpenCourseWare)</dt>
-    <dd>Worked through the full course independently; Banach and Hilbert spaces, bounded operators, and the spectral theorem for compact self-adjoint operators. <a href="notes/mit18102/notes.pdf" target="_blank" rel="noopener">My 18.102 lecture notes (PDF)</a>.</dd>
-
-    <dt>Analysis on manifolds — <a href="https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/" target="_blank" rel="noopener">MIT 18.101, Analysis II</a> (OpenCourseWare, Victor Guillemin), with Munkres, <em>Analysis on Manifolds</em></dt>
-    <dd>Worked through the first part of the course with the book; a review of topology, differentiation through the inverse and implicit function theorems, the integral over rectangles and bounded sets, rectifiable sets and improper integrals. <a href="notes/mit18101/notes.pdf" target="_blank" rel="noopener">My 18.101 notes (PDF)</a>.</dd>
-
-    <dt>Abstract algebra — Artin, <em>Algebra</em></dt>
-    <dd>Groups, rings, fields and Galois theory, read before taking the honours algebra sequence.</dd>
-
-    <dt>Algebra 3 — the MATH 456 material</dt>
-    <dd>Self-studied in place of the course.</dd>
-  </dl>
+  <!-- One <li> per book or course: its title in <span class="title">, then a line or two about it. -->
+  <ul class="reading">
+    <li><span class="title">Real analysis — <a href="https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/" target="_blank" rel="noopener">MIT 18.100A, Real Analysis</a> (OpenCourseWare, Casey Rodriguez)</span>
+      Worked through the full course independently before the honours analysis sequence; construction of the reals, sequences and series, metric-space topology, continuity, differentiation and the Riemann integral. <a href="notes/mit18100/notes.pdf" target="_blank" rel="noopener">My 18.100A lecture notes (PDF)</a>.</li>
+    <li><span class="title">Functional analysis — <a href="https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/" target="_blank" rel="noopener">MIT 18.102, Introduction to Functional Analysis</a> (OpenCourseWare)</span>
+      Worked through the full course independently; Banach and Hilbert spaces, bounded operators, and the spectral theorem for compact self-adjoint operators. <a href="notes/mit18102/notes.pdf" target="_blank" rel="noopener">My 18.102 lecture notes (PDF)</a>.</li>
+    <li><span class="title">Analysis on manifolds — <a href="https://ocw.mit.edu/courses/18-101-analysis-ii-fall-2005/" target="_blank" rel="noopener">MIT 18.101, Analysis II</a> (OpenCourseWare, Victor Guillemin), with Munkres, <em>Analysis on Manifolds</em></span>
+      Worked through the first part of the course with the book; a review of topology, differentiation through the inverse and implicit function theorems, the integral over rectangles and bounded sets, rectifiable sets and improper integrals. <a href="notes/mit18101/notes.pdf" target="_blank" rel="noopener">My 18.101 notes (PDF)</a>.</li>
+    <li><span class="title">Abstract algebra — Artin, <em>Algebra</em></span>
+      Groups, rings, fields and Galois theory, read before taking the honours algebra sequence.</li>
+    <li><span class="title">Algebra 3 — the MATH 456 material</span>
+      Self-studied in place of the course.</li>
+  </ul>
 
   <h2>Currently</h2>
   <!-- Move items up into the list above when you finish them. -->
-  <p>Complex analysis — Ahlfors, <em>Complex Analysis</em>.</p>
+  <ul class="reading">
+    <li><span class="title">Complex analysis — Ahlfors, <em>Complex Analysis</em></span></li>
+  </ul>
 </main>
 
 <footer>
