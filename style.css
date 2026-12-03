@@ -369,6 +369,12 @@ th {
   font-size: .9rem;
 }
 
+/* A title with a link beside it (the reading page's notes): the link follows the
+   title on the same line, smaller. */
+.entries .head { margin-bottom: .15rem; }
+.entries .head .title { display: inline; }
+.entries .head a { margin-left: .6rem; font-size: .9rem; }
+
 /* The fold-out (entry lists and table cells): a small label such as "Summary",
    "Abstract" or "Contents"; the text opens under it. */
 .entries details, td details { margin-top: .25rem; }
