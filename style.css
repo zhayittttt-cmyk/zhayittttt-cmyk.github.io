@@ -338,21 +338,40 @@ th {
   }
 }
 
-/* Reading list: one bullet per book or course, its title in bold ---- */
+/* Entry lists (reading and research pages): one bullet per item, its title in bold,
+   then optionally a muted line of details and a summary that opens on a click ---- */
 
-.reading {
+.entries {
   margin: 0 0 1rem;
   padding-left: 1.25rem;
 }
 
-.reading li { margin-top: 1rem; }
-.reading li::marker { color: var(--muted); }
+.entries li { margin-top: 1rem; }
+.entries li::marker { color: var(--muted); }
 
-.reading .title {
+.entries .title {
   display: block;
   font-weight: 600;
   margin-bottom: .15rem;
 }
+
+.entries .meta {
+  display: block;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+/* The fold-out: a small "Summary" or "Abstract" label; the text opens under it. */
+.entries details { margin-top: .25rem; }
+
+.entries summary {
+  width: fit-content;
+  cursor: pointer;
+  color: var(--link);
+  font-size: .9rem;
+}
+
+.entries details p { margin: .35rem 0 0; }
 
 /* Callout box ------------------------------------------------ */
 

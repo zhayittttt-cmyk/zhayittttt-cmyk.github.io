@@ -12,7 +12,7 @@
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="favicon-192.png?v=2" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
-  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="style.css?v=16">
   <script src="links.js?v=2" defer></script>
 </head>
 <body>
@@ -33,24 +33,30 @@
 </header>
 
 <main>
+  <!-- One <li> per item: its title in <span class="title">, a line of details in
+       <span class="meta">, and, if there is more to say, the text inside a <details>
+       that opens on a click; its <summary> is the label (Summary, Abstract). -->
   <h2>Projects</h2>
-
-  <h3>Descriptive set theory</h3>
-  <p class="muted small">Ongoing &middot; with the support of Prof. <a href="https://www.math.mcgill.ca/atserunyan/" target="_blank" rel="noopener">Anush Tserunyan</a> (Department of Mathematics and Statistics, McGill)</p>
-
-  <p>I am working on an open problem in descriptive set theory.</p>
-
-  <h3>Gamma oscillations in the vestibular cortex</h3>
-  <p class="muted small">Summer 2026 &middot; Undergraduate Researcher, <a href="https://www.mcgill.ca/comp-sys-neuro-lab/" target="_blank" rel="noopener">Computational Systems Neuroscience Laboratory</a> (Prof. Maurice Chacron, Department of Physiology, McGill) &middot; Mackey-Glass Summer Research Bursary</p>
-
-  <p>Recordings from the parieto-insular vestibular cortex (PIVC) show stronger gamma-band activity (roughly 30–58 Hz) during natural vestibular stimulation than during artificial stimuli such as sinusoidal motion. I worked on a computational model of this difference: a recurrent network of exponential integrate-and-fire excitatory and inhibitory neurons, driven by both kinds of stimulus and compared against the experimental local field potential recordings.</p>
+  <ul class="entries">
+    <li><span class="title">Descriptive set theory</span>
+      <span class="meta">Ongoing &middot; an open problem, with the support of Prof. <a href="https://www.math.mcgill.ca/atserunyan/" target="_blank" rel="noopener">Anush Tserunyan</a> (Department of Mathematics and Statistics, McGill)</span></li>
+    <li><span class="title">Gamma oscillations in the vestibular cortex</span>
+      <span class="meta">Summer 2026 &middot; Undergraduate Researcher, <a href="https://www.mcgill.ca/comp-sys-neuro-lab/" target="_blank" rel="noopener">Computational Systems Neuroscience Laboratory</a> (Prof. Maurice Chacron, Department of Physiology, McGill) &middot; Mackey-Glass Summer Research Bursary</span>
+      <details>
+        <summary>Summary</summary>
+        <p>Recordings from the parieto-insular vestibular cortex (PIVC) show stronger gamma-band activity (roughly 30–58 Hz) during natural vestibular stimulation than during artificial stimuli such as sinusoidal motion. I worked on a computational model of this difference: a recurrent network of exponential integrate-and-fire excitatory and inhibitory neurons, driven by both kinds of stimulus and compared against the experimental local field potential recordings.</p>
+      </details></li>
+  </ul>
 
   <h2>Writing</h2>
-
-  <h3>A Brief Introduction to the Borel Hierarchy</h3>
-  <p class="muted small">Expository paper &middot; in preparation, for <em>The δelta-εpsilon</em>, the McGill undergraduate mathematics journal</p>
-
-  <p>How the Borel sets are built up from the open sets in a hierarchy indexed by the countable ordinals, and three consequences in descriptive set theory: a bound on the number of Borel sets, the strictness of the hierarchy by Cantor's diagonal argument, and the perfect set property for Borel sets.</p>
+  <ul class="entries">
+    <li><span class="title">A Brief Introduction to the Borel Hierarchy</span>
+      <span class="meta">Expository paper &middot; in preparation, for <em>The δelta-εpsilon</em>, the McGill undergraduate mathematics journal</span>
+      <details>
+        <summary>Abstract</summary>
+        <p>How the Borel sets are built up from the open sets in a hierarchy indexed by the countable ordinals, and three consequences in descriptive set theory: a bound on the number of Borel sets, the strictness of the hierarchy by Cantor's diagonal argument, and the perfect set property for Borel sets.</p>
+      </details></li>
+  </ul>
 </main>
 
 <footer>
