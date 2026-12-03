@@ -355,6 +355,14 @@ th {
   margin-bottom: .15rem;
 }
 
+/* On the research page the titles are underlined instead of bold. */
+.entries.underlined .title {
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
 .entries .meta {
   display: block;
   color: var(--muted);
