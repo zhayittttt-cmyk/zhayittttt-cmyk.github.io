@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Short math notes: basic set theory (PDF) — Yitian Zhang</title>
-  <meta name="description" content="Short LaTeX notes on facts used all over mathematics, as PDFs: the Cantor–Schröder–Bernstein theorem, cardinality, the axiom of choice and Zorn's lemma, and the arithmetic of infinite sets.">
+  <title>Short math notes: set theory and real analysis (PDF) — Yitian Zhang</title>
+  <meta name="description" content="Short LaTeX notes on facts used all over mathematics, as PDFs: the Cantor–Schröder–Bernstein theorem, cardinality, the axiom of choice and Zorn's lemma, the arithmetic of infinite sets, and Lebesgue's criterion for Riemann integrability.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
@@ -12,7 +12,7 @@
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="favicon-192.png?v=2" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
-  <link rel="stylesheet" href="style.css?v=19">
+  <link rel="stylesheet" href="style.css?v=20">
   <script src="links.js?v=2" defer></script>
 </head>
 <body>
@@ -38,7 +38,7 @@
 
   <!--
     One PDF per topic in notes/short/, lowercase names with no spaces.
-    One heading and one table per subject; add a row per note.
+    One heading and one table per subject, each <table class="short">; add a row per note.
     Each topic has a symbol before it, with the topic text wrapped in a <span>:
     <td><span class="course"><span class="sym" aria-hidden="true">ℵ<sub>0</sub></span><span>topic</span></span></td>
     Add class "multi" to a symbol of two or more characters (AC), which sets it smaller.
@@ -47,7 +47,7 @@
   -->
   <h3>Basic set theory</h3>
   <div class="table-wrap">
-  <table>
+  <table class="short">
     <thead>
       <tr><th>Topic</th><th>Notes</th><th class="nowrap">Updated</th></tr>
     </thead>
@@ -56,6 +56,18 @@
       <tr><td><span class="course"><span class="sym" aria-hidden="true">ℵ<sub>0</sub></span><span>Cardinality, the elementary facts: countable sets, the diagonal argument, sets of the size of&nbsp;ℝ</span></span></td><td><a href="notes/short/cardinality.pdf" target="_blank" rel="noopener">PDF</a></td><td class="nowrap">Nov 2026</td></tr>
       <tr><td><span class="course"><span class="sym multi" aria-hidden="true">AC</span><span>The Axiom of Choice, Zorn's lemma, Hausdorff maximal principle, well-ordering theorem and their equivalence; applications of the Zorn's lemma</span></span></td><td><a href="notes/short/axiom-of-choice-and-zorns-lemma.pdf" target="_blank" rel="noopener">PDF</a></td><td class="nowrap">Nov 2026</td></tr>
       <tr><td><span class="course"><span class="sym" aria-hidden="true">κ<sup>2</sup></span><span>Arithmetic of infinite sets: for an infinite set <i>A</i>, the sets <i>k</i>&nbsp;×&nbsp;<i>A</i>, ℕ&nbsp;×&nbsp;<i>A</i> and <i>A</i>&nbsp;×&nbsp;<i>A</i> are in bijection with&nbsp;<i>A</i></span></span></td><td><a href="notes/short/arithmetic-of-infinite-sets.pdf" target="_blank" rel="noopener">PDF</a></td><td class="nowrap">Nov 2026</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Real Analysis</h3>
+  <div class="table-wrap">
+  <table class="short">
+    <thead>
+      <tr><th>Topic</th><th>Notes</th><th class="nowrap">Updated</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="course"><span class="sym" aria-hidden="true">∫</span><span>Proofs of the Lebesgue integrability criterion</span></span></td><td><a href="notes/short/lebesgue-criterion.pdf" target="_blank" rel="noopener">PDF</a></td><td class="nowrap">Dec 2026</td></tr>
     </tbody>
   </table>
   </div>

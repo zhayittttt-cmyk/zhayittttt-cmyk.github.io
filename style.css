@@ -193,6 +193,10 @@ th {
 
 .nowrap { white-space: nowrap; }
 
+/* Short-note tables (notes page, one per subject): the topic column takes the spare
+   width, so the Notes and Updated columns line up from one table to the next. */
+table.short th:first-child, table.short td:first-child { width: 100%; }
+
 /* Course symbols (notes page): a symbol before each course name, in the
    colour of its term. Markup in the editing notes at the top of notes.html. */
 .course {
