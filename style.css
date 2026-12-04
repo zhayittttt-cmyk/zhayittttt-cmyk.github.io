@@ -221,6 +221,12 @@ table.short th:first-child, table.short td:first-child { width: 100%; }
 .sym sub { font-size: .6em; vertical-align: -.25em; }
 .sym .scripts sup, .sym .scripts sub { font-size: .55em; }
 
+/* A fold-out under a course name (private notes page) starts under the name, past
+   the symbol. Its text takes the column's width without widening it, so opening it
+   doesn't move the other columns (phones: see the phone section). */
+.course + details { margin-left: 2.2rem; }
+.course + details p { contain: inline-size; }
+
 .term:has(> h3.fall) { --season: var(--fall); }
 .term:has(> h3.winter) { --season: var(--winter); }
 
@@ -340,6 +346,10 @@ table.short th:first-child, table.short td:first-child { width: 100%; }
     align-self: end;
     margin: 0 1rem 1rem 0;
   }
+
+  /* The course column is narrow here, so the text of a fold-out under a course
+     name gets at least 14rem; the strip then scrolls a little further. */
+  .course + details p { min-width: 14rem; }
 }
 
 /* Entry lists (reading and research pages): one bullet per item, its title in bold,
