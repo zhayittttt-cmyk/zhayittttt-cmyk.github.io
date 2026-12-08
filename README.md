@@ -16,6 +16,7 @@ style.css         all styling; colours and widths are variables at the top
 links.js          changes the colour of a clicked link in the page content until the page is refreshed
 cv/cv.pdf         your CV                                  (add the file)
 notes/mit<number>/notes.pdf       MIT reading notes, linked from the reading page
+notes/math456/notes.pdf           MATH 456 (Algebra 3) reading notes, linked from the reading page
 notes/short/<topic>.pdf           short notes, one PDF per topic
 problem-sets/<topic>.pdf          tutoring problem sets   (add the files)
 fonts/            math-symbols.woff2: the symbols ⊗ ℙ ℤ ∫ ⇄ ℵ ∇ for the notes page (Noto Sans Math, OFL.txt)
