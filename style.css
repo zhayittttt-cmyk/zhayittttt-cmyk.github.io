@@ -363,6 +363,18 @@ table.short th:first-child, table.short td:first-child { width: 100%; }
 .entries li { margin-top: 1rem; }
 .entries li::marker { color: var(--muted); }
 
+/* With the class "ruled" (reading page), a pale line separates the entries, like the
+   rows of a table; it runs under the bullets too. */
+.entries.ruled li + li { position: relative; padding-top: 1rem; }
+.entries.ruled li + li::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -1.25rem;
+  right: 0;
+  border-top: 1px solid var(--rule);
+}
+
 .entries .title {
   display: block;
   font-weight: 600;
