@@ -383,11 +383,10 @@ table.short th:first-child, table.short td:first-child { width: 100%; }
   font-size: .9rem;
 }
 
-/* A title with a link beside it (the reading page's notes): the link follows the
-   title on the same line, smaller. */
-.entries .head { margin-bottom: .15rem; }
-.entries .head .title { display: inline; }
-.entries .head a { margin-left: .6rem; font-size: .9rem; }
+/* A title with a link beside it (the reading page's notes): the link sits on the
+   title's line, smaller, at the right end of the line. */
+.entries .head { display: flex; align-items: baseline; gap: 1rem; margin-bottom: .15rem; }
+.entries .head a { margin-left: auto; font-size: .9rem; white-space: nowrap; }
 
 /* The fold-out (entry lists and table cells): a small label such as "Summary",
    "Abstract" or "Contents"; the text opens under it. */
