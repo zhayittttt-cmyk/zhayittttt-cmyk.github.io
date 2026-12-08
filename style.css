@@ -363,10 +363,10 @@ table.short th:first-child, table.short td:first-child { width: 100%; }
 .entries li { margin-top: 1rem; }
 .entries li::marker { color: var(--muted); }
 
-/* With the class "ruled" (reading page), a pale line separates the entries, like the
-   rows of a table; it runs under the bullets too. */
-.entries.ruled li + li { position: relative; padding-top: 1rem; }
-.entries.ruled li + li::before {
+/* With the class "ruled" (reading page), a pale line runs above each entry, like the
+   rows of a table, from under the bullet to the right edge. */
+.entries.ruled li { position: relative; padding-top: 1rem; }
+.entries.ruled li::before {
   content: "";
   position: absolute;
   top: 0;
