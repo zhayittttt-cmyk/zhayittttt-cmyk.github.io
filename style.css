@@ -265,6 +265,9 @@ table.short th:first-child, table.short td:first-child { width: 100%; }
 
 .capsule li:last-child { margin-bottom: 0; }
 
+/* A pale line between entries, as between the rows of a table. */
+.capsule li + li { border-top: 1px solid var(--rule); padding-top: .4rem; }
+
 .capsule .when {
   font-size: .64rem;
   letter-spacing: .04em;
