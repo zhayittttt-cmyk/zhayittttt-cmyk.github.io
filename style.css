@@ -352,6 +352,11 @@ table.short th:first-child, table.short td:first-child { width: 100%; }
   .course + details p { min-width: 14rem; }
 }
 
+/* Bulleted lists in the page content: the bullet is a grey tilde ---------- */
+
+main ul { list-style-type: "~\2002"; }
+main li::marker { color: var(--muted); }
+
 /* Entry lists (reading and research pages): one bullet per item, its title in bold,
    then optionally a muted line of details and a summary that opens on a click ---- */
 
@@ -361,7 +366,6 @@ table.short th:first-child, table.short td:first-child { width: 100%; }
 }
 
 .entries li { margin-top: 1rem; }
-.entries li::marker { color: var(--muted); }
 
 /* With the class "ruled" (reading page), a pale line runs above each entry, like the
    rows of a table, from under the bullet to the right edge. */
