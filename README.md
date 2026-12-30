@@ -7,7 +7,7 @@ Plain HTML, one stylesheet, one small script, no build step. Hosted on GitHub Pa
 ```
 index.html        home: intro, links, hobbies
 notes.html        short notes, one table per subject (course notes are kept private)
-trivia.html       small problems with drop-down answers, linked from the notes page
+trivia.html       small problems with drop-down answers
 research.html     research
 tutoring.html     tutoring info + problem sets
 reading.html      self-study list

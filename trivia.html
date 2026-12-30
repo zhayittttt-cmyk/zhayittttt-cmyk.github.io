@@ -18,8 +18,25 @@
   <!-- KaTeX draws the formulas: LaTeX between $ signs, or $$ for a line of its own. -->
   <link rel="stylesheet" href="katex/katex.min.css?v=0.19.1">
   <script src="katex/katex.min.js?v=0.19.1" defer></script>
-  <script src="katex/auto-render.min.js?v=0.19.1" defer
-    onload="renderMathInElement(document.querySelector('main'), {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]})"></script>
+  <script src="katex/auto-render.min.js?v=0.19.1" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (!window.renderMathInElement) return;
+      var main = document.querySelector("main");
+      renderMathInElement(main, { delimiters: [
+        { left: "$$", right: "$$", display: true },
+        { left: "$", right: "$", display: false }
+      ] });
+      // Punctuation right after a formula joins its last piece, so that a line never starts with it.
+      main.querySelectorAll(".katex").forEach(function (formula) {
+        var pieces = formula.querySelectorAll(".katex-base"), after = formula.parentNode.nextSibling;
+        var mark = pieces.length && after && after.nodeType === 3 && /^[.,;:?!)'-]+/.exec(after.data);
+        if (!mark) return;
+        pieces[pieces.length - 1].append(mark[0]);
+        after.data = after.data.slice(mark[0].length);
+      });
+    });
+  </script>
 </head>
 <body>
 
@@ -30,6 +47,7 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="research.html">Research</a></li>
       <li><a href="notes.html">Notes</a></li>
+      <li><a href="trivia.html" aria-current="page">Trivia</a></li>
       <li><a href="reading.html">Reading</a></li>
       <li><a href="tutoring.html">Tutoring</a></li>
       <li><a href="now.html">Now</a></li>
@@ -40,12 +58,12 @@
 
 <main>
   <h2>Trivia</h2>
-  <p>Small problems that I find interesting. Each answer opens on a click.</p>
-
   <!-- One <li> per problem; copy one to add a problem. Its id is the end of its link
        (trivia.html#tetrahedron). The title goes in <span class="title">, the source, if
        known, in <span class="meta">, the question in <p>, and the answer in the grey box
-       inside <details>. Write formulas in LaTeX between $ signs; write &lt; for a bare <. -->
+       inside <details>. An answer first proves the main problem on its own (about 2/3 of
+       the text), then the generalization (about 1/3). Write formulas in LaTeX between
+       $ signs; write &lt; for a bare <. -->
   <ul class="entries underlined ruled">
     <li id="tetrahedron"><span class="title">A random tetrahedron</span>
       <span class="meta">Also Putnam 1992, A6</span>
@@ -54,10 +72,12 @@
       <details>
         <summary>Answer</summary>
         <div class="note">
-          <p>$1/8$ for the tetrahedron, and $1/2^n$ in general.</p>
-          <p>Put the center at the origin. Pick $v_1, \dots, v_n, q$ independently and uniformly, then flip a fair coin for each $v_i$ to either keep it or replace it by $-v_i$. The sphere is symmetric about the origin, so the points we end up with, $\varepsilon_1 v_1, \dots, \varepsilon_n v_n, q$ with $\varepsilon_i = \pm 1$, are still independent and uniform.</p>
-          <p>With probability 1, any $n$ of the vectors $v_1, \dots, v_n, q$ are linearly independent, so $$-q = c_1 v_1 + \dots + c_n v_n$$ for unique $c_i$, and no $c_i$ is zero. In terms of the new points, the coefficient of $\varepsilon_i v_i$ is $\varepsilon_i c_i$.</p>
-          <p>The origin is in the convex hull exactly when it is a combination of the points with nonnegative coefficients, not all zero. The coefficient of $q$ is then positive, because the $v_i$ are independent, so we can scale it to 1. This means that $-q$ is a combination of the $\varepsilon_i v_i$ with nonnegative coefficients, that is, $\varepsilon_i$ is the sign of $c_i$ for every $i$. Whatever $v_1, \dots, v_n, q$ are, this is exactly one of the $2^n$ equally likely outcomes of the coin flips, so the probability is $1/2^n$.</p>
+          <p>The probability is $1/8$.</p>
+          <p>Put the center at the origin and call the points $a, b, c, d$. After picking them, flip a coin for each of $a$, $b$ and $c$, and on tails replace that point by the opposite one: $a$ by $-a$, and so on. The sphere is symmetric, so the four points are still independent and uniform. We show that, whatever the points were before the coin flips, exactly one of the $8$ outcomes gives a tetrahedron that contains the origin.</p>
+          <p>With probability 1, any three of the points are linearly independent. So $$-d = xa + yb + zc$$ for unique $x, y, z$, and none of them is zero.</p>
+          <p>The tetrahedron contains the origin exactly when some weighted average of $a, b, c, d$ is $0$. The weight of $d$ can't be $0$, because $a, b, c$ are independent, so we can divide by it. This writes $-d$ as a combination of $a, b, c$ with nonnegative coefficients. So the tetrahedron contains the origin exactly when $x, y, z$ are all positive.</p>
+          <p>Replacing $a$ by $-a$ changes the sign of $x$ and nothing else. In the same way, $b$ controls the sign of $y$, and $c$ the sign of $z$. So exactly one outcome of the three coin flips makes $x, y, z$ all positive, and the probability is $1/8$.</p>
+          <p>In general, the probability is $1/2^n$. For example, a random triangle in a circle contains the center with probability $1/4$. The proof is the same. Call the points $v_1, \dots, v_n, q$ and flip a coin for each $v_i$. With probability 1, $-q = c_1 v_1 + \dots + c_n v_n$ for unique nonzero $c_i$. The convex hull contains the origin exactly when every $c_i$ is positive, and the coin for $v_i$ controls the sign of $c_i$. So exactly one of the $2^n$ outcomes works.</p>
           <p>The proof only uses the symmetry about the center, so the answer is the same for points picked uniformly in the ball.</p>
         </div>
       </details></li>
@@ -67,12 +87,11 @@
       <details>
         <summary>Answer</summary>
         <div class="note">
-          <p>In general, they are exactly the maps $f = g \circ \operatorname{rank}$, where $g \colon \{0, \dots, n\} \to \{0, \dots, n\}$ is nondecreasing. The only surjective one is the rank itself.</p>
-          <p>First, if $\operatorname{rank} A \le \operatorname{rank} B$, then $A = PBQ$ for some $P$ and $Q$. To see this, let $D_k$ be the diagonal matrix with $k$ ones followed by zeros, and let $s = \operatorname{rank} A$ and $r = \operatorname{rank} B$. Row and column operations give $A = U' D_s V'$ and $B = U D_r V$ with $U, V, U', V'$ invertible. Since $s \le r$, we have $D_s = D_s D_r$, so $A = (U' D_s U^{-1})\, B\, (V^{-1} V')$.</p>
-          <p>So $\operatorname{rank} A \le \operatorname{rank} B$ implies $f(A) = f(PBQ) \le f(BQ) \le f(B)$. In particular, matrices of the same rank have the same value, so $f = g \circ \operatorname{rank}$ with $g$ nondecreasing.</p>
-          <p>Conversely, every such map satisfies the inequality, because $\operatorname{rank}(AB) \le \min(\operatorname{rank} A, \operatorname{rank} B)$ and $g$ is nondecreasing.</p>
-          <p>If $f$ is surjective, then so is $g$. A surjective map from a finite set to itself is a bijection, and the only nondecreasing bijection of $\{0, \dots, n\}$ is the identity. So $f = \operatorname{rank}$.</p>
-          <p>There are $\binom{2n+1}{n}$ such maps in total, and the proof works over any field.</p>
+          <p>First, multiplying by an invertible matrix doesn't change $f$. If $P$ is invertible, then $f(PA) \le f(A)$, and also $f(A) = f(P^{-1} P A) \le f(PA)$. So $f(PA) = f(A)$, and in the same way $f(AP) = f(A)$.</p>
+          <p>Let $D_r$ be the diagonal matrix with $r$ ones followed by zeros. If $A$ has rank $r$, then row and column operations turn $A$ into $D_r$, so $A = P D_r Q$ with $P$ and $Q$ invertible. By the first step, $f(A) = f(D_r)$. So $f(A)$ depends only on the rank of $A$.</p>
+          <p>Next, $D_r = D_r D_{r+1}$, so $f(D_r) \le f(D_{r+1})$. This gives $$f(D_0) \le f(D_1) \le \dots \le f(D_n).$$ These $n+1$ numbers are all the values of $f$. Since $f$ is surjective, each of $0, 1, \dots, n$ is among them, so each appears exactly once, in order. So $f(D_r) = r$ for every $r$, which means that $f(A) = \operatorname{rank} A$ for all $A$.</p>
+          <p>In general, the maps are exactly $f(A) = g(\operatorname{rank} A)$ with $g \colon \{0, \dots, n\} \to \{0, \dots, n\}$ nondecreasing. Only the last step used surjectivity, so every $f$ has this form, with $g(r) = f(D_r)$. Conversely, every such map satisfies the inequality, because $\operatorname{rank}(AB) \le \min(\operatorname{rank} A, \operatorname{rank} B)$ and $g$ is nondecreasing.</p>
+          <p>For example, $f$ can be constant, or it can be $1$ on invertible matrices and $0$ on all others. There are $\binom{2n+1}{n}$ such maps in total, and the proof works over any field.</p>
         </div>
       </details></li>
   </ul>
