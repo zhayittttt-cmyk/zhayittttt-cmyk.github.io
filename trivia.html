@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trivia: small math problems with answers — Yitian Zhang</title>
+  <meta name="description" content="Small math problems with their answers: the probability that a random tetrahedron in a sphere contains the center, in every dimension, and the rank of a matrix characterized by one inequality.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="icon" href="favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="favicon-192.png?v=2" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+  <link rel="stylesheet" href="style.css?v=27">
+  <script src="links.js?v=2" defer></script>
+
+  <!-- KaTeX draws the formulas: LaTeX between $ signs, or $$ for a line of its own. -->
+  <link rel="stylesheet" href="katex/katex.min.css?v=0.19.1">
+  <script src="katex/katex.min.js?v=0.19.1" defer></script>
+  <script src="katex/auto-render.min.js?v=0.19.1" defer
+    onload="renderMathInElement(document.querySelector('main'), {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]})"></script>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="index.html">Yitian Zhang</a>
+  <nav aria-label="Site">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="notes.html">Notes</a></li>
+      <li><a href="reading.html">Reading</a></li>
+      <li><a href="tutoring.html">Tutoring</a></li>
+      <li><a href="now.html">Now</a></li>
+      <li><a href="cv/cv.pdf" target="_blank" rel="noopener">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h2>Trivia</h2>
+  <p>Small problems that I find interesting. Each answer opens on a click.</p>
+
+  <!-- One <li> per problem; copy one to add a problem. Its id is the end of its link
+       (trivia.html#tetrahedron). The title goes in <span class="title">, the source, if
+       known, in <span class="meta">, the question in <p>, and the answer in the grey box
+       inside <details>. Write formulas in LaTeX between $ signs; write &lt; for a bare <. -->
+  <ul class="entries underlined ruled">
+    <li id="tetrahedron"><span class="title">A random tetrahedron</span>
+      <span class="meta">Also Putnam 1992, A6</span>
+      <p>Pick four points on a sphere, independently and uniformly at random. What is the probability that the tetrahedron with these vertices contains the center of the sphere?</p>
+      <p>In general, pick $n+1$ points in the same way on the unit sphere in $\mathbb{R}^n$. What is the probability that their convex hull contains the center?</p>
+      <details>
+        <summary>Answer</summary>
+        <div class="note">
+          <p>$1/8$ for the tetrahedron, and $1/2^n$ in general.</p>
+          <p>Put the center at the origin. Pick $v_1, \dots, v_n, q$ independently and uniformly, then flip a fair coin for each $v_i$ to either keep it or replace it by $-v_i$. The sphere is symmetric about the origin, so the points we end up with, $\varepsilon_1 v_1, \dots, \varepsilon_n v_n, q$ with $\varepsilon_i = \pm 1$, are still independent and uniform.</p>
+          <p>With probability 1, any $n$ of the vectors $v_1, \dots, v_n, q$ are linearly independent, so $$-q = c_1 v_1 + \dots + c_n v_n$$ for unique $c_i$, and no $c_i$ is zero. In terms of the new points, the coefficient of $\varepsilon_i v_i$ is $\varepsilon_i c_i$.</p>
+          <p>The origin is in the convex hull exactly when it is a combination of the points with nonnegative coefficients, not all zero. The coefficient of $q$ is then positive, because the $v_i$ are independent, so we can scale it to 1. This means that $-q$ is a combination of the $\varepsilon_i v_i$ with nonnegative coefficients, that is, $\varepsilon_i$ is the sign of $c_i$ for every $i$. Whatever $v_1, \dots, v_n, q$ are, this is exactly one of the $2^n$ equally likely outcomes of the coin flips, so the probability is $1/2^n$.</p>
+          <p>The proof only uses the symmetry about the center, so the answer is the same for points picked uniformly in the ball.</p>
+        </div>
+      </details></li>
+    <li id="rank"><span class="title">Rank from one inequality</span>
+      <p>Let $f \colon M_n(\mathbb{R}) \to \{0, 1, \dots, n\}$ be a surjective map such that $f(AB) \le \min(f(A), f(B))$ for all $A, B$. Prove that $f(A) = \operatorname{rank} A$ for all $A$.</p>
+      <p>In general, which maps satisfy the inequality if $f$ doesn't have to be surjective?</p>
+      <details>
+        <summary>Answer</summary>
+        <div class="note">
+          <p>In general, they are exactly the maps $f = g \circ \operatorname{rank}$, where $g \colon \{0, \dots, n\} \to \{0, \dots, n\}$ is nondecreasing. The only surjective one is the rank itself.</p>
+          <p>First, if $\operatorname{rank} A \le \operatorname{rank} B$, then $A = PBQ$ for some $P$ and $Q$. To see this, let $D_k$ be the diagonal matrix with $k$ ones followed by zeros, and let $s = \operatorname{rank} A$ and $r = \operatorname{rank} B$. Row and column operations give $A = U' D_s V'$ and $B = U D_r V$ with $U, V, U', V'$ invertible. Since $s \le r$, we have $D_s = D_s D_r$, so $A = (U' D_s U^{-1})\, B\, (V^{-1} V')$.</p>
+          <p>So $\operatorname{rank} A \le \operatorname{rank} B$ implies $f(A) = f(PBQ) \le f(BQ) \le f(B)$. In particular, matrices of the same rank have the same value, so $f = g \circ \operatorname{rank}$ with $g$ nondecreasing.</p>
+          <p>Conversely, every such map satisfies the inequality, because $\operatorname{rank}(AB) \le \min(\operatorname{rank} A, \operatorname{rank} B)$ and $g$ is nondecreasing.</p>
+          <p>If $f$ is surjective, then so is $g$. A surjective map from a finite set to itself is a bijection, and the only nondecreasing bijection of $\{0, \dots, n\}$ is the identity. So $f = \operatorname{rank}$.</p>
+          <p>There are $\binom{2n+1}{n}$ such maps in total, and the proof works over any field.</p>
+        </div>
+      </details></li>
+  </ul>
+</main>
+
+<footer>
+  <p>yit dot zha3 at gmail dot com &middot; <a href="https://github.com/zhayittttt-cmyk" target="_blank" rel="noopener">GitHub</a></p>
+</footer>
+
+</body>
+</html>

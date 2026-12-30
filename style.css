@@ -429,6 +429,21 @@ main li::marker { color: var(--muted); }
   font-size: .95rem;
 }
 
+/* Trivia page ------------------------------------------------ */
+
+/* An entry list where each entry is a question, with its answer in a callout box
+   inside a fold-out. */
+.entries li > p { margin-bottom: .5rem; }
+.entries li > p:first-of-type { margin-top: .4rem; }
+.entries details .note { margin-top: .5rem; }
+.entries details .note p { margin: 0 0 .7rem; }
+.entries details .note p:last-child { margin-bottom: 0; }
+
+/* Formulas, drawn by KaTeX (the katex folder), sized to match the text around them.
+   One on a line of its own scrolls sideways when it is wider than the screen. */
+main .katex { font-size: 1.08em; }
+.katex-display { overflow-x: auto; overflow-y: hidden; }
+
 /* Footer ----------------------------------------------------- */
 
 footer {
