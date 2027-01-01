@@ -440,9 +440,10 @@ main li::marker { color: var(--muted); }
 .entries details .note p:last-child { margin-bottom: 0; }
 
 /* Formulas, drawn by KaTeX (the katex folder), sized to match the text around them.
-   One on a line of its own scrolls sideways when it is wider than the screen. */
+   One on a line of its own scrolls sideways when it is wider than the screen; its
+   padding keeps the tops and bottoms of tall formulas from being cut off. */
 main .katex { font-size: 1.08em; }
-.katex-display { overflow-x: auto; overflow-y: hidden; }
+main .katex-display { margin: .6em 0; padding: .4em 0; overflow-x: auto; overflow-y: hidden; }
 
 /* Footer ----------------------------------------------------- */
 

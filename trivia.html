@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Trivia: small math problems with answers — Yitian Zhang</title>
-  <meta name="description" content="Small math problems with their answers: the probability that a random tetrahedron in a sphere contains the center, in every dimension, and the rank of a matrix characterized by one inequality.">
+  <meta name="description" content="Small math problems with their answers: the probability that a random tetrahedron in a sphere contains the center, in every dimension, the rank of a matrix characterized by one inequality, and choosing 51 of 100 bags with at least half of every fruit.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
@@ -12,7 +12,7 @@
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="favicon-192.png?v=2" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
-  <link rel="stylesheet" href="style.css?v=27">
+  <link rel="stylesheet" href="style.css?v=28">
   <script src="links.js?v=2" defer></script>
 
   <!-- KaTeX draws the formulas: LaTeX between $ signs, or $$ for a line of its own. -->
@@ -92,6 +92,20 @@
           <p>Next, $D_r = D_r D_{r+1}$, so $f(D_r) \le f(D_{r+1})$. This gives $$f(D_0) \le f(D_1) \le \dots \le f(D_n).$$ These $n+1$ numbers are all the values of $f$. Since $f$ is surjective, each of $0, 1, \dots, n$ is among them, so each appears exactly once, in order. So $f(D_r) = r$ for every $r$, which means that $f(A) = \operatorname{rank} A$ for all $A$.</p>
           <p>In general, the maps are exactly $f(A) = g(\operatorname{rank} A)$ with $g \colon \{0, \dots, n\} \to \{0, \dots, n\}$ nondecreasing. Only the last step used surjectivity, so every $f$ has this form, with $g(r) = f(D_r)$. Conversely, every such map satisfies the inequality, because $\operatorname{rank}(AB) \le \min(\operatorname{rank} A, \operatorname{rank} B)$ and $g$ is nondecreasing.</p>
           <p>For example, $f$ can be constant, or it can be $1$ on invertible matrices and $0$ on all others. There are $\binom{2n+1}{n}$ such maps in total, and the proof works over any field.</p>
+        </div>
+      </details></li>
+    <li id="fruit"><span class="title">51 bags of fruit</span>
+      <span class="meta">All-Russian Olympiad 2005</span>
+      <p>Each of 100 families brings a bag with any number of apples, oranges and bananas, possibly zero. Prove that we can choose 51 bags that together contain at least half of all the apples, at least half of all the oranges and at least half of all the bananas.</p>
+      <p>In general, for $n$ bags and $d \le n$ kinds of fruit, what is the smallest number of bags that is always enough?</p>
+      <details>
+        <summary>Answer</summary>
+        <div class="note">
+          <p>Suppose that we can cut bags: we take a fraction $x_i$ of bag $i$, with $0 \le x_i \le 1$, and the bag is cut if $0 &lt; x_i &lt; 1$. Taking half of every bag gives exactly half of each fruit. We now change the fractions, without changing how much of each fruit we take, until at most three bags are cut.</p>
+          <p>If at least four bags are cut, change the fraction of each cut bag by some amount $t_i$. We still take the same amount of each fruit if the $t_i$ satisfy three homogeneous linear equations, one for each fruit. There are at least four unknowns, so there is a solution that is not all zeros. Move the fractions in this direction until one of them reaches $0$ or $1$. That bag is no longer cut. Repeat this until at most three bags are cut.</p>
+          <p>Now each bag is taken, left behind or cut. What we take is half of each fruit, so the taken bags and the cut bags together contain at least half of each fruit. What we leave behind is also half of each fruit, so the same is true for the bags left behind and the cut bags together. If $c \le 3$ bags are cut, then the other $100 - c$ are taken or left behind, so one of these two choices has at most $$\frac{100 - c}{2} + c = \frac{100 + c}{2} \le 51.5$$ bags, which means at most $51$. If it has fewer, add any other bags.</p>
+          <p>In general, the answer is $\lfloor (n+d)/2 \rfloor$. This many bags are enough by the same proof: there are now $d$ equations, so at most $d$ bags are cut at the end, and one of the two choices has at most $(n+d)/2$ bags.</p>
+          <p>Fewer bags are not always enough. In the original problem, put all the apples in one bag, all the oranges in another, and one banana in each of the other $98$. Then we need the first two bags and $49$ of the others, so $51$ in total. With $d$ kinds of fruit, do the same with $d - 1$ special bags.</p>
         </div>
       </details></li>
   </ul>
