@@ -106,6 +106,7 @@
           <p>Now each bag is taken, left behind or cut. What we take is half of each fruit, so the taken bags and the cut bags together contain at least half of each fruit. What we leave behind is also half of each fruit, so the same is true for the bags left behind and the cut bags together. If $c \le 3$ bags are cut, then the other $100 - c$ are taken or left behind, so one of these two choices has at most $$\frac{100 - c}{2} + c = \frac{100 + c}{2} \le 51.5$$ bags, which means at most $51$. If it has fewer, add any other bags.</p>
           <p>In general, the answer is $\lfloor (n+d)/2 \rfloor$. This many bags are enough by the same proof: there are now $d$ equations, so at most $d$ bags are cut at the end, and one of the two choices has at most $(n+d)/2$ bags.</p>
           <p>Fewer bags are not always enough. In the original problem, put all the apples in one bag, all the oranges in another, and one banana in each of the other $98$. Then we need the first two bags and $49$ of the others, so $51$ in total. With $d$ kinds of fruit, do the same with $d - 1$ special bags.</p>
+          <p>The proof is an example of linear programming relaxation: we replace $x_i \in \{0, 1\}$ by $0 \le x_i \le 1$, take an extreme point of the feasible region, where at most $d$ of the $x_i$ are fractional, and round.</p>
         </div>
       </details></li>
   </ul>
